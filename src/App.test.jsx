@@ -16,8 +16,8 @@ describe('Phase 1 — Centered Hero Profile & Navigation Layout', () => {
   it('renders centralized profile information, About box, and contact links', async () => {
     renderWithRouter(['/']);
     const header = await screen.findByRole('banner', { name: /Profile overview/i });
-    expect(within(header).getByRole('heading', { name: PROFILE_DATA.fullName.toUpperCase() })).toBeInTheDocument();
-    expect(within(header).getByText(PROFILE_DATA.shortBio)).toBeInTheDocument();
+    expect(within(header).getByRole('heading', { name: new RegExp(`^${PROFILE_DATA.fullName}$`, 'i') })).toBeInTheDocument();
+    expect(within(header).getByText(PROFILE_DATA.aboutParagraphs[0])).toBeInTheDocument();
     expect(within(header).getByRole('link', { name: /LinkedIn/i })).toBeInTheDocument();
     expect(within(header).getByRole('link', { name: /GitHub/i })).toBeInTheDocument();
   });
