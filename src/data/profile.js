@@ -1,6 +1,7 @@
 export const PROFILE_DATA = {
   fullName: 'Saurabh Mishra',
   title: 'Aspiring Data Scientist',
+  email: 'saurabhmishrads@gmail.com',
   shortBio:
     'Data Science student with a Mathematics background focused on Artificial Intelligence, Machine Learning, NLP, and Data Analytics.',
   aboutParagraphs: [
