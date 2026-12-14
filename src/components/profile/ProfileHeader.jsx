@@ -46,7 +46,7 @@ export default function ProfileHeader({ profile = PROFILE_DATA }) {
   const github = profile.socials?.find((s) => s.id === 'github');
 
   return (
-    <header className="hero-profile">
+    <header className="hero-profile" aria-label="Profile overview">
       <div className="hero-avatar-ring">
         <img
           src={profile.avatar?.src || '/images/profile.jpg'}
