@@ -47,34 +47,34 @@ export default function ProfileHeader({ profile = PROFILE_DATA }) {
 
   return (
     <header className="hero-profile" aria-label="Profile overview">
-      <div className="hero-avatar-ring">
+      <div className="hero-avatar-wrapper">
         <img
           src={profile.avatar?.src || '/images/profile.jpg'}
           alt={profile.avatar?.alt || profile.fullName}
-          className="hero-avatar"
+          className="hero-avatar-img"
         />
       </div>
 
-      <h1 className="hero-name">{profile.fullName}</h1>
-      <p className="hero-title">{profile.title}</p>
+      <h1 className="hero-name">{profile.fullName.toUpperCase()}</h1>
+      <p className="hero-subtitle">{profile.title}</p>
 
-      <div className="hero-bio-card">
-        <span className="hero-bio-label">About Me</span>
+      <div className="hero-about-box">
+        <span className="hero-about-label">About Me</span>
         {profile.aboutParagraphs?.length ? (
-          <div className="hero-bio-paragraphs">
+          <div className="hero-about-paragraphs">
             {profile.aboutParagraphs.map((paragraph, index) => (
-              <p key={index} className="hero-bio">
+              <p key={index} className="hero-about-text">
                 {paragraph}
               </p>
             ))}
             {profile.careerGoal && (
-              <p className="hero-bio hero-bio-goal">
+              <p className="hero-about-text hero-about-goal">
                 <strong>{profile.careerGoal}</strong>
               </p>
             )}
           </div>
         ) : (
-          <p className="hero-bio">{profile.shortBio}</p>
+          <p className="hero-about-text">{profile.shortBio}</p>
         )}
       </div>
 

@@ -1,6 +1,6 @@
 .centered-shell {
   min-height: 100vh;
-  background-color: var(--bg-primary);
+  background: transparent;
   color: var(--text-primary);
   padding: 2.5rem 1.25rem 4rem;
   overflow-x: hidden;
@@ -36,12 +36,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 .hero-avatar-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center top;
   border-radius: 50%;
 }
 
@@ -75,16 +77,16 @@
 /* Framed About Box */
 .hero-about-box {
   width: 100%;
-  max-width: 720px;
+  max-width: 780px;
   margin-top: 1.25rem;
-  padding: 1rem 1.35rem;
+  padding: 1.15rem 1.4rem;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-default);
   border-radius: var(--radius-md);
   text-align: left;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.5rem;
 }
 
 .hero-about-label {
@@ -95,10 +97,24 @@
   color: var(--accent-primary);
 }
 
+.hero-about-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
 .hero-about-text {
   font-size: 0.92rem;
   color: var(--text-secondary);
-  line-height: 1.6;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.hero-about-goal {
+  color: var(--text-primary);
+  border-left: 3px solid var(--accent-primary);
+  padding-left: 0.75rem;
+  margin-top: 0.2rem;
 }
 
 /* Horizontal LinkedIn | GitHub | Email Row */
