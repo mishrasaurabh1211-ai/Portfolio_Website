@@ -29,8 +29,17 @@ describe('Phase 3 — Project Details Case Study Page', () => {
     expect(repoLink).toHaveAttribute('target', '_blank');
   });
 
-  it('does not render a Live Demo button when liveDemoUrl is null', () => {
-    renderDetailRoute('/projects/databuddy');
+  it('renders Live Demo link for DataBuddy and hides it when liveDemoUrl is null', () => {
+    const { unmount } = renderDetailRoute('/projects/databuddy');
+    const demoLink = screen.getByRole('link', { name: /Live Demo/i });
+    expect(demoLink).toBeInTheDocument();
+    expect(demoLink).toHaveAttribute(
+      'href',
+      'https://databuddy-shak53bm2sf9r5zoztqv4j.streamlit.app/'
+    );
+    unmount();
+
+    renderDetailRoute('/projects/bengali-llm-evaluation');
     expect(screen.queryByRole('link', { name: /Live Demo/i })).not.toBeInTheDocument();
   });
 
