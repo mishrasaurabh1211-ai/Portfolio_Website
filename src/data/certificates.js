@@ -38,8 +38,8 @@ export const CERTIFICATES_DATA = [
     issuer: 'DeepLearning.AI (Coursera)',
     category: 'Artificial Intelligence / ML',
     completionDate: 'December 16, 2026',
-    credentialId: 'O2FANOKOZZEG',
-    verificationUrl: 'https://coursera.org/verify/O2FANOKOZZEG',
+    credentialId: 'O2FANOKO7ZEG',
+    verificationUrl: 'https://www.coursera.org/account/accomplishments/verify/O2FANOKO7ZEG',
     assetUrl: '/certificates/deep-learning-coursera.png',
     assetType: 'image',
     description:
