@@ -19,7 +19,7 @@ export const PROJECTS_DATA = [
       'DataBuddy is an end-to-end interactive data science web application built with Streamlit. It streamlines exploratory data analysis (EDA), automated missing-value and outlier diagnostics, configurable data preprocessing pipelines, interactive Plotly charts, baseline Scikit-learn model training, and clean dataset/report exports.',
     technologies: ['Python', 'Streamlit', 'Pandas', 'Scikit-learn', 'Plotly'],
     githubUrl: 'https://github.com/mishrasaurabh1211-ai/databuddy',
-    liveDemoUrl: null,
+    liveDemoUrl: 'https://databuddy-shak53bm2sf9r5zoztqv4j.streamlit.app/',
     thumbnail: {
       src: '/images/projects/databuddy.png',
       accentGradient: 'linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%)',
@@ -55,7 +55,7 @@ export const PROJECTS_DATA = [
       'Implemented interactive Plotly visualization modules and downloadable cleaned dataset exports.',
     ],
     results: [
-      'Published as an open-source, modular Streamlit application on GitHub.',
+      'Published as an open-source, modular Streamlit application on GitHub and deployed live on Streamlit Community Cloud.',
     ],
     media: [],
   },
