@@ -32,4 +32,17 @@ export const CERTIFICATES_DATA = [
     description:
       'Certificate of Internship awarded by Innovexis Pvt. Ltd. for completing a Data Science & AI/ML internship covering exploratory data analysis, predictive modeling, NLP sentiment analysis, and time-series forecasting.',
   },
+  {
+    id: 'neural-networks-deep-learning',
+    title: 'Neural Networks and Deep Learning',
+    issuer: 'DeepLearning.AI (Coursera)',
+    category: 'Artificial Intelligence / ML',
+    completionDate: 'December 16, 2026',
+    credentialId: 'O2FANOKOZZEG',
+    verificationUrl: 'https://coursera.org/verify/O2FANOKOZZEG',
+    assetUrl: '/certificates/deep-learning-coursera.png',
+    assetType: 'image',
+    description:
+      'Completed foundational coursework in neural network architectures, forward and backward propagation, vectorized implementation, and deep neural network optimization instructed by Andrew Ng.',
+  },
 ];
